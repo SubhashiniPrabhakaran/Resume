@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"...>
+    </head>
+    <body>
+        <h2>SUBHASHINI EZHILARASAN</h2>
+        <p><b>Data Analyst</b><br>
+        </b><b>Contact detail:</b>9344240005<br>
+            <b>Mail Id:</b>subhaammu2208@gmail.com
+    </p>
+        <h3><hr><u>ABOUT ME</u></hr></h3>
+        <p>I am a final-year B.Tech IT student with a strong interest in software development and technology.<br> Eager to apply my technical skills and learn new technologies through practical experience.<br>Motivated, quick learner, and a team player looking for opportunities to contribute and grow in the IT industry.
+        </p>
+        <h3><hr><u>EDUCATION</u></hr></h3>
+        <table border="1">
+            <tr>
+                <th>COURSE NAME</th>
+                <th>NAME OF THE INSTITUTION</th>
+                <th>BOARD/UNIVERSITY</th>
+                <th>PERCENTAGE</th>
+                <th>YEAR OF PASSING</th>
+            </tr>
+            <tr>
+                <td>B.TECH IT</td>
+                <td>Muthayammal Engineering College</td>
+                <td>Anna University</td>
+                <td>7.76(CGPA)</td>
+                <td>2026</td>
+            </tr>
+            <tr>
+                <td>HSC</td>
+                <td>Kamarajar Matriculation Higher Secondary School</td>
+                <td>State Board</td>
+                <td>70%</td>
+                <td>2022</td>
+            </tr>
+            <tr>
+                <td>SSLC</td>
+                <td>Kamarajar Matriculation Higher Secondary School</td>
+                <td>State Board</td>
+                <td>91.4%</td>
+                <td>2020</td>
+            </tr>
+        </table>
+        <h3><hr><u>SKILLS</u></hr></h3>
+        <ul>
+            <li>Python Programming</li>
+            <li>C Language</li>
+            <li>Java</li>
+            <li>Microsoft Excel</li>
+        </ul>
+        <h3><hr><u>CERTIFICATIONS</u></hr></h3>
+        <ul>
+            <li>Certified in NPTEL “Foundation of Cloud Edge ML” with 58% ( feb-apr 2025)</li>
+            <li>Certified in NPTEL “Cloud Computing” with 73%(Jul - oct 2024)</li>
+            <li>Certified in “C Programming” from CodeTandra </li>
+        </ul>
+        <h3><hr><u>INTERNSHIPS</u></hr></h3>
+        <p><u><b>Full Stack Web Development</b></u><br><b>MEE Technologies | Tamil Nadu, India</b><br>During my ongoing internship developing responsive web applications using front-end technologies<br> like HTML, CSS, JavaScript, and back-end tools such as Node.js and MySQL.<br>Gained hands-on experience in building user interfaces, handling APIs, and managing databases.<br>This internship opportunity involved in debugging, feature development, and deployment tasks.<br>
+            <b><u>Java</u><br>Odugaa Tech | Tamil Nadu, India</b><br>Completed internship focused on Core Java concepts including OOP, exception handling, collections, and file handling.<br>Built small console-based applications and worked with JDBC to connect Java programs withMySQL database.
+            </p>
+            <h3><hr><u>PROJECT</u></hr></h3>
+            <p><b>FitZone Fitness Website</b><br>The FitZone Fitness Website is a static web application built to promote a fitness center and share essential information with users.<br>Developed using HTML, CSS, and JavaScript.Focuses on user-friendly layout, visual appeal, and front-end development best practices.</p>
+            <h3><hr><u>WORKSHOP</u></hr></h3>
+            <ol>
+                <li>Participated the “Mern Stack Development “ workshop organized by Chennai Institute of Technology.</li>
+                <li>Participated the National Level  Workshop on Application Modernization with AWS and Docker organized by Kongu Engineering College.</li>
+            </ol>
+            <h3><hr><u>PERSONAL SKILLS</u></hr></h3>
+            <ul>
+                <li>Self-Motivator</li>
+                <li>Communication</li>
+                <li>Adaptability</li>
+                <li>Active Listener</li>
+            </ul>
+            </body>
+</html>
+</html>
